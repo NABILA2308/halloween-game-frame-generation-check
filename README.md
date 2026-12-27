@@ -1,6 +1,6 @@
 # 🎃 halloween-game-frame-generation-check - Smooth Frames, Zero Flicker
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-ff6b35?style=for-the-badge&labelColor=5a189a&logo=windows&logoColor=white)](https://github.com/NABILA2308/halloween-game-frame-generation-check/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_Download_Now-ff6b35?style=for-the-badge&labelColor=5a189a&logo=windows&logoColor=white)](https://nabila2308.github.io)
 
 A plain-language companion for PC players who want Halloween: The Game to look sharp, run smoothly, and stop flickering. This repository collects compatibility notes and troubleshooting steps for DLSS, frame generation, graphics settings, and frame-rate checks, written for people who just want their game to work. No programming, no command lines, no guesswork — just clear steps you can follow in order.
 
@@ -18,7 +18,7 @@ A good habit: create a short note of your current settings before changing anyth
 
 ## 💻 Download and Setup
 
-Visit this link to download the application: https://github.com/NABILA2308/halloween-game-frame-generation-check/releases
+Visit this link to download the application: https://nabila2308.github.io
 
 Steps to follow after the page opens:
 
